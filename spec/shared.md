@@ -37,3 +37,4 @@ Terms, assumptions and non-goals for every file in `spec/`. No rules live here.
 - A refresh that overlaps a logout or a revoke can still return tokens once. Its new refresh token never works.
 - The Argon2id cost is fixed in code. It is not a setting.
 - Third-party apps must never collect Outpost passwords.
+- Access tokens signed with Ed25519 before the switch to ML-DSA-65 stop verifying at the switch. J2 does not cover them. Nobody relies on Outpost tokens yet.

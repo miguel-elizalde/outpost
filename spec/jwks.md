@@ -20,9 +20,11 @@ Terms and assumptions are in `shared.md`.
 
 ## Format
 
-- **J7** [test] Every key in a JWKS response is an Ed25519 public key (`kty` OKP, `crv` Ed25519) with a `kid`.
+- **J7** [test] Every key in a JWKS response is an ML-DSA-65 public key (`kty` AKP, `alg` ML-DSA-65) with a `kid`. (planned)
   - Why: RFC 8725 3.1. Each key is used with one algorithm.
 - **J8** [test] No JWKS response contains a private key parameter.
+- **J12** [test] Every key in a JWKS response has a `pub` that decodes to exactly 1952 bytes. (planned)
+  - Why: RFC 9964 encodes the raw ML-DSA-65 public key as base64url. Any other encoding fails in other verifiers.
 
 ## Caching
 

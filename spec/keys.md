@@ -1,6 +1,6 @@
 # Signing keys
 
-The key provider creates Ed25519 key pairs on a schedule and signs access tokens for auth.
+The key provider creates ML-DSA-65 key pairs on a schedule and signs access tokens for auth.
 
 Terms and assumptions are in `shared.md`.
 
